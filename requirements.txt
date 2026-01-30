@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+google-generativeai
+PyPDF2
+youtube-search-python
+python-multipart
